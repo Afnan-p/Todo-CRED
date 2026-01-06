@@ -1,0 +1,24 @@
+    body { margin: 0;  color:#020c19; display:grid; place-items:center; margin-right: 500px; margin-top: 200px; font-family: system-ui, Arial, sans-serif; background-image: url(assets/new-year-s-resolutions-still-life.jpg);background-repeat: no-repeat;background-size: cover;}
+  .app {  width:auto; background: rgba(229, 210, 210, 0.2); padding:20px 18px; border-radius:16px; box-shadow: 0 10px 30px rgba(0,0,0,.35);  }
+    input[type="text"]{ flex:1; padding:10px 12px; border-radius:10px; border:1px solid #bdbec1; background:#010713; color:#e5e7eb; outline:none; }
+    button { padding:10px 14px; border:#e2e8f0 ; border-radius:5px; cursor:pointer; background:#f0f2f6; color:rgb(16, 15, 15); font-weight:600;}
+    button:active { transform: translateY(2px); }.edit-btn{margin-left: 10px;}
+    .delete-btn{margin-left: 10px;color: red; }
+    .add-btn{margin-left: 10px;}
+    
+      .apps {  background: rgba(229, 210, 210, 0.2);
+   width:auto;padding:20px 18px; border-radius:16px; box-shadow: 0 10px 30px rgba(0,0,0,.35); margin-top: 20px; }
+
+      ul { list-style:none; padding:0; margin:14px 0 0; }
+    li { display:flex; align-items:center; gap:10px; padding:10px 8px; border:1px solid #1f2937; border-radius:12px; margin-bottom:10px; background:#0b1220; }
+    li input[type="checkbox"] { width:18px; height:18px; }
+   
+    .complete-btn{ margin-left: 10px; }
+     .filter-section{display: flex; gap: 10px; margin-top: 20px;}
+.filter-btn{background:#f0f2f6; color: rgb(14, 13, 13);}
+.all{
+  display: flex; justify-content: space-between ; margin-top: 15px;
+  
+}
+
+.text{font-size: 20px; font-weight:bold;}
