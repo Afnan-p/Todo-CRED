@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import TudoBody from './TudoBody'
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/todo";
+const API_URL = "http://localhost:5000/api/todo";
 
 
 // function TudoHead({datas,setDatas,setAllData}) {

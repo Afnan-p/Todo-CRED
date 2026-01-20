@@ -6,7 +6,7 @@ import TudoBody from './components/TudoBody'
 import TudoHead from './components/TudoHead'
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/todo";
+const API_URL = "http://localhost:5000/api/todo";
 
 function App() {
 

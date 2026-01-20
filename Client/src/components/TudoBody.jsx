@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import axios from "axios";
-const API_URL = "http://localhost:5000/todo";
+const API_URL = "http://localhost:5000/api/todo";
 
 // function TudoBody({ datas, setDatas, alldata, setEditInput, setEditIndex }) {
 function TudoBody({datas,setDatas,setAllData,alldata,setEditInput, setEditIndex,fetchtask}) {
